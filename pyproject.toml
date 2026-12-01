@@ -2,7 +2,7 @@
 name = "crcmanip"
 version = "1.0.0"
 description = "Manipulate CRC checksums."
-authors = ["Marcin Kurczewski <dash@wind.garden>"]
+authors = ["Laura Kurczewska <dash@bad.pink>"]
 license = "MIT"
 readme = "README.md"
 repository = "https://github.com/rr-/pycrcmanip"
